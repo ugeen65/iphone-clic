@@ -8,6 +8,21 @@ Connect an iPhone to Linux with one click. Click again to disconnect it.
 - **Second click:** unmounts it and tells you that the cable can be removed.
 - **Cable pulled out too early?** The hanging mount (`Input/output error`) is cleaned up at the next click.
 
+Click the icon:
+
+![The iPhone icon in the dock](docs/icon.png)
+
+The iPhone is connected and its folder opens:
+
+![The iPhone folder open, with the message that it is connected](docs/connected.png)
+
+Click again, and it is disconnected:
+
+![The message that the cable can be removed](docs/disconnected.png)
+
+The screenshots are in Italian; the messages follow the language of your system
+(English or Italian).
+
 It is a single Bash script around [ifuse](https://github.com/libimobiledevice/ifuse) and
 [libimobiledevice](https://libimobiledevice.org/), which do the real work.
 
