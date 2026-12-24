@@ -4,6 +4,8 @@ Connect an iPhone to Linux with one click. Click again to disconnect it.
 
 *[Italiano più sotto](#italiano)*
 
+Also on / anche su: [GitHub](https://github.com/ugeen65/iphone-clic) · [Codeberg](https://codeberg.org/eugeada6V/iphone-clic)
+
 - **First click:** mounts the iPhone on `~/iphone` and opens the folder. Photos are in `DCIM`.
 - **Second click:** unmounts it and tells you that the cable can be removed.
 - **Cable pulled out too early?** The hanging mount (`Input/output error`) is cleaned up at the next click.
